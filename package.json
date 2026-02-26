@@ -1,0 +1,15 @@
+{
+  "name": "docs-as-code",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs": "node tools/docs-cli.js",
+    "docs:help": "node tools/docs-cli.js help",
+    "docs:new:feature": "node tools/docs-cli.js new:feature",
+    "docs:new:entity": "node tools/docs-cli.js new:entity",
+    "docs:new:ux": "node tools/docs-cli.js new:ux-flow",
+    "docs:list": "node tools/docs-cli.js list",
+    "docs:validate": "node tools/docs-cli.js validate",
+    "docs:status": "node tools/docs-cli.js status"
+  }
+}

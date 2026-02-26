@@ -1,0 +1,5 @@
+feature:
+  required_files:
+    - spec.md
+    - api.md
+    - ux.md

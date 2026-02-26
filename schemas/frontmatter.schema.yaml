@@ -1,0 +1,13 @@
+required:
+  - type
+  - id
+  - owners
+  - status
+properties:
+  type: string
+  id: string
+  owners: array
+  status: string
+  version: number
+  dependencies: array
+  tags: array

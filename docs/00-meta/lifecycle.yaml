@@ -1,0 +1,9 @@
+feature:
+  draft:
+    edit: any
+  review:
+    edit: owners
+  approved:
+    edit: owners
+  implemented:
+    edit: owners

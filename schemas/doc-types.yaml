@@ -1,0 +1,16 @@
+feature:
+  required_sections:
+    - Purpose
+    - User Stories
+    - Functional Rules
+    - API
+    - UX
+    - Done Criteria
+entity:
+  required_sections:
+    - Fields
+    - Relations
+    - Rules
+ux-flow:
+  required_sections:
+    - Steps
