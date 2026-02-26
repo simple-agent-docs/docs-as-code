@@ -1,7 +1,6 @@
 ---
 type: feature
 id: {{id}}
-owners: []
 dependencies: []
 entities: []
 apis: []
@@ -13,65 +12,59 @@ template: feature@1
 
 # Feature: {{name}}
 
+<!-- ━━━ PRODUCT sections (PM fills these) ━━━ -->
+
 ## Purpose
-<!-- Why does this feature exist? What problem does it solve for the user? -->
-<!-- Keep it to 2-3 sentences. Focus on user value, not implementation. -->
+<!-- [PM] Why does this feature exist? What user problem does it solve?
+     Write 2-3 sentences. Focus on user value.
+     Example: "Users currently can't track their login history.
+     This feature lets them see when and where they signed in." -->
 
 ## Actors
-<!-- Who interacts with this feature? List roles or personas. -->
-<!-- Example:
-- **Admin** — can create and configure
-- **Member** — can view and participate
-- **System** — triggers automated actions
--->
+<!-- [PM] Who uses this feature? List the people/roles involved.
+     Example:
+     - **End User** — logs in and views their account
+     - **Admin** — can reset passwords and manage accounts -->
 
 ## User Stories
-<!-- Format: As a [role], I want [goal], so that [benefit] -->
-<!-- Example:
-- As an Admin, I want to create a project, so that my team can organize work
-- As a Member, I want to view project details, so that I understand the scope
--->
+<!-- [PM] What do users want to achieve?
+     Format: As a [who], I want [what], so that [why]
+     Example:
+     - As a User, I want to log in with email, so that I can access my account
+     - As a User, I want to reset my password, so that I can recover access -->
 
 ## Functional Rules
-<!-- Business logic and constraints. Be specific and testable. -->
-<!-- Example:
-- Name must be unique within an organization
-- Must have at least one owner
-- Deleting requires confirmation and archives for 30 days
--->
+<!-- [PM + Backend] What are the business rules?
+     Write rules that anyone can understand and verify.
+     Example:
+     - Password must be at least 8 characters
+     - Account locks after 5 failed attempts
+     - Session expires after 30 minutes of inactivity -->
+
+<!-- ━━━ TECHNICAL sections (Engineering fills these) ━━━ -->
 
 ## Data Impact
-<!-- What entities are created, modified, or deleted? -->
-<!-- Example:
-- Creates: Project entity
-- Modifies: User.projects (adds reference)
-- Triggers: ProjectCreated event
--->
+<!-- [Backend] What data changes when this feature is used?
+     Example:
+     - Creates: Session record
+     - Updates: User.last_login timestamp
+     - Logs: LoginAttempt event -->
 
 ## API
-<!-- Summary of endpoints. Full details in api.md -->
-<!-- Example:
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| POST   | /projects | Create |
-| GET    | /projects/:id | Get by ID |
--->
+<!-- [Backend] Summary of endpoints. Full details in api.md -->
 
 ## UX
-<!-- Summary of user flows. Full details in ux.md -->
+<!-- [Design + Frontend] Summary of screens and flows. Full details in ux.md -->
 
 ## Edge Cases
-<!-- What could go wrong? How should the system handle it? -->
-<!-- Example:
-- Duplicate name → validation error
-- Delete with active tasks → warn, require confirmation
--->
+<!-- [QA + Backend] What can go wrong? Full details in edge-cases.md -->
+
+<!-- ━━━ SHARED sections (Everyone) ━━━ -->
 
 ## Done Criteria
-<!-- When is this feature complete? -->
-<!-- Example:
-- [ ] API endpoints implemented and tested
-- [ ] UX flows match spec
-- [ ] Entity schema migrated
-- [ ] Integration tests pass
--->
+<!-- [All] When is this feature complete? Check off as you go.
+     Example:
+     - [ ] User stories are validated by PM
+     - [ ] UX designs are approved
+     - [ ] API endpoints implemented and tested
+     - [ ] Edge cases documented and covered -->

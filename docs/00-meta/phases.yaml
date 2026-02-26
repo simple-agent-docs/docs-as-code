@@ -1,0 +1,94 @@
+# Feature lifecycle phases (based on OpenAI SDLC)
+# https://developers.openai.com/codex/guides/build-ai-native-engineering-team
+#
+# Each feature progresses: plan → design → build → test → review → document → deploy
+# A phase can only advance when its gate criteria are met.
+
+phases:
+  - id: plan
+    name: "Plan"
+    description: "Define what the feature is, who it's for, and why it matters"
+    owner: [author]
+    deliverables:
+      spec.md:
+        - Purpose
+        - Actors
+        - User Stories
+        - Functional Rules
+    gate: "Purpose and User Stories are filled"
+
+  - id: design
+    name: "Design"
+    description: "Define the user experience and data model"
+    owner: [author, reviewer]
+    deliverables:
+      ux.md:
+        - Screens
+        - User Flow
+        - States
+      spec.md:
+        - Data Impact
+    gate: "UX flows and data model are defined"
+
+  - id: build
+    name: "Build"
+    description: "Define the API contracts and implement"
+    owner: [author]
+    deliverables:
+      api.md:
+        - Endpoints
+        - Authentication
+        - Error Codes
+    gate: "API endpoints are defined"
+
+  - id: test
+    name: "Test"
+    description: "Define edge cases and test plan"
+    owner: [author, reviewer]
+    deliverables:
+      edge-cases.md:
+        - Bad Input
+        - Conflicts
+        - Failures
+        - Permissions
+        - Limits
+      test-plan.md:
+        - Scenarios
+        - Acceptance Criteria
+    gate: "Edge cases documented and test scenarios defined"
+
+  - id: review
+    name: "Review"
+    description: "Review all specs for completeness and correctness"
+    owner: [reviewer, approver]
+    deliverables: {}
+    gate: "All reviewers have approved"
+
+  - id: document
+    name: "Document"
+    description: "Finalize documentation and verify Done Criteria"
+    owner: [author]
+    deliverables:
+      spec.md:
+        - Done Criteria
+    gate: "Done Criteria checklist is complete"
+
+  - id: deploy
+    name: "Deploy"
+    description: "Deployment checklist and monitoring plan"
+    owner: [approver]
+    deliverables:
+      deploy.md:
+        - Pre-deploy Checklist
+        - Rollback Plan
+        - Monitoring
+    gate: "Deploy checklist is complete and signed off"
+
+# Role mapping per phase:
+#   Plan    → PM (author)
+#   Design  → Design + Frontend (author), PM (reviewer)
+#   Build   → Backend + Frontend (author)
+#   Test    → QA + Backend (author), PM (reviewer)
+#   Review  → All reviewers + approvers
+#   Document → PM + author (finalize)
+#   Deploy  → Tech Lead (approver), Backend (author)

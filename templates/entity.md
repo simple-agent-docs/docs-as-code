@@ -1,7 +1,6 @@
 ---
 type: entity
 id: {{id}}
-owners: []
 version: 1
 template: entity@1
 status: draft

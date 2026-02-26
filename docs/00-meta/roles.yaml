@@ -1,0 +1,19 @@
+roles:
+  author:
+    description: "Writes and maintains the content"
+    can: [create, edit]
+  reviewer:
+    description: "Reviews content and provides feedback"
+    can: [comment, request-changes, approve]
+  approver:
+    description: "Final sign-off, can change status"
+    can: [comment, approve, change-status]
+
+# Role resolution order (highest to lowest specificity):
+#   1. Section-level  (OWNERS.yaml → sections → file → section)
+#   2. File-level     (OWNERS.yaml → files → file)
+#   3. Feature-level  (OWNERS.yaml → defaults)
+#   4. Folder-level   (CODEOWNERS)
+#
+# Section-level inline annotations (<!-- @author: @team -->)
+# are for quick reference only. OWNERS.yaml is the source of truth.

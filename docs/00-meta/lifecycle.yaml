@@ -1,9 +1,15 @@
 feature:
   draft:
     edit: any
+    change_status: [author, approver]
   review:
-    edit: owners
+    edit: [author]
+    comment: [reviewer, approver]
+    approve: [reviewer, approver]
+    change_status: [approver]
   approved:
-    edit: owners
+    edit: [author, approver]
+    change_status: [approver]
   implemented:
-    edit: owners
+    edit: [approver]
+    change_status: [approver]

@@ -1,0 +1,30 @@
+# Role assignments for feature: {{id}}
+# Roles: author (writes), reviewer (reviews), approver (sign-off)
+
+defaults:
+  author: []
+  reviewer: []
+  approver: []
+
+files:
+  spec.md:
+    author: []
+  api.md:
+    author: []
+  ux.md:
+    author: []
+  edge-cases.md:
+    author: []
+
+sections:
+  spec.md:
+    Purpose:
+      author: []
+    User Stories:
+      author: []
+    Functional Rules:
+      author: []
+    Data Impact:
+      author: []
+    Done Criteria:
+      author: []

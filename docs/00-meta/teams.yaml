@@ -1,0 +1,52 @@
+teams:
+  - id: "@pm-team"
+    name: "Product Management"
+    default_roles: [author]
+    members:
+      - id: "@alice"
+        name: "Alice Nguyen"
+      - id: "@bob"
+        name: "Bob Tran"
+
+  - id: "@backend-team"
+    name: "Backend Engineering"
+    default_roles: [author, reviewer]
+    members:
+      - id: "@charlie"
+        name: "Charlie Le"
+      - id: "@dave"
+        name: "Dave Pham"
+      - id: "@eve"
+        name: "Eve Vo"
+
+  - id: "@frontend-team"
+    name: "Frontend Engineering"
+    default_roles: [author, reviewer]
+    members:
+      - id: "@frank"
+        name: "Frank Hoang"
+      - id: "@grace"
+        name: "Grace Do"
+      - id: "@henry"
+        name: "Henry Bui"
+
+  - id: "@design-team"
+    name: "Design"
+    default_roles: [reviewer]
+    members:
+      - id: "@iris"
+        name: "Iris Mai"
+
+  - id: "@qa-team"
+    name: "QA"
+    default_roles: [reviewer]
+    members:
+      - id: "@jack"
+        name: "Jack Ly"
+
+  - id: "@tech-lead"
+    name: "Tech Lead"
+    default_roles: [approver]
+    members:
+      - id: "@kate"
+        name: "Kate Vu"

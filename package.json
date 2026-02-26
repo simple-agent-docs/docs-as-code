@@ -9,6 +9,10 @@
     "docs:new:entity": "node tools/docs-cli.js new:entity",
     "docs:new:ux": "node tools/docs-cli.js new:ux-flow",
     "docs:list": "node tools/docs-cli.js list",
+    "docs:phase": "node tools/docs-cli.js phase",
+    "docs:my-tasks": "node tools/docs-cli.js my-tasks",
+    "docs:teams": "node tools/docs-cli.js teams",
+    "docs:roles": "node tools/docs-cli.js roles",
     "docs:validate": "node tools/docs-cli.js validate",
     "docs:status": "node tools/docs-cli.js status"
   }

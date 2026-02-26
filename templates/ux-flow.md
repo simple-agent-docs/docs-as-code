@@ -1,7 +1,6 @@
 ---
 type: ux-flow
 id: {{id}}
-owners: []
 version: 1
 status: draft
 ---

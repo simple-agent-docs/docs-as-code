@@ -1,5 +1,30 @@
+sections:
+  - id: "00-meta"
+    purpose: "Naming rules, lifecycle, registry, structure definitions"
+  - id: "01-overview"
+    purpose: "Vision, scope, stakeholders"
+  - id: "02-domain"
+    purpose: "Entity specs"
+    subfolders: [entities]
+  - id: "03-features"
+    purpose: "Feature specs (spec.md + api.md + ux.md per feature)"
+  - id: "04-integrations"
+    purpose: "External service integrations"
+  - id: "05-agent-tasks"
+    purpose: "Automated/AI agent task specs"
+  - id: "06-api"
+    purpose: "Global API conventions, auth, error handling"
+  - id: "07-ux"
+    purpose: "UX flows and shared patterns"
+    subfolders: [flows]
+  - id: "08-glossary"
+    purpose: "Shared terminology"
+
 feature:
   required_files:
     - spec.md
     - api.md
     - ux.md
+    - edge-cases.md
+    - test-plan.md
+    - deploy.md
